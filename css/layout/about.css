@@ -25,6 +25,8 @@
 }
 
 .about__part {
+    border-bottom: var(--basik-border-style);
+    border-left: var(--basik-border-style);
     width: 96%;
     display: flex;
     align-items: center;
