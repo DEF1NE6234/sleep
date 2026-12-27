@@ -1,23 +1,22 @@
 .about {
-    font-family: "Alumni Sans", sans-serif;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: var(--bg-color-secondary);
 }
 
 .about__container {
-    width: 100%;
+    width: 90%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: var(--space-l);
 }
 
 .about__title {
     width: 100%;
     padding: var(--space-m);
-    background-color: var(--bg-color-primary);
+    background-color: var(--bg-color-quadruple);
     text-align: center;
     font-size: clamp(2rem, 3.65vw, 4.375rem);
     font-weight: 900;
@@ -31,7 +30,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: var(--space-m) 0;
+    padding: var(--space-l);
 }
 
 .about__text {
@@ -77,6 +76,36 @@
     font-weight: 600;
     font-size: clamp(1.125rem, 1.875vw, 2.25rem);
 }
+.about__img-box {
+    width: 100%;
+    border-radius: var(--border-radius-m);
+    background: url("../../img/cat-in-bad.jpg") center / cover;
+    aspect-ratio: 2 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    background-repeat: no-repeat;
+    padding: var(--space-l);
+}
+.about__block-3 {
+    width: 96%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: var(--space-m);
+}
+.about__img-label {
+    color: #3c3a36;
+    font-weight: 600;
+    font-size: clamp(1.625rem, 3vw, 2.625rem);
+}
+.about__line {
+    height: calc(2 * var(--space-l));
+    border-radius: var(--border-radius-l);
+    width: 15%;
+    background-color: var(--bg-color-thirdy);
+}
 @media screen and (max-width: 743px) {
     .about__text {
         gap: var(--space-m);
@@ -101,8 +130,15 @@
     .about__img {
         width: 25%;
     }
+    .about__sub-part {
+        width: 100%;
+    }
     .about__label {
         font-size: clamp(1rem, 2.6vw, 1.625rem);
+        width: 100%;
+    }
+    .about__line {
+        width: 50%;
     }
 }
 @media screen and (min-width: 744px) and (max-width: 1279px) {
@@ -132,5 +168,8 @@
     }
     .about__text {
         gap: var(--space-l);
+    }
+    .about__line {
+        width: 35%;
     }
 }
