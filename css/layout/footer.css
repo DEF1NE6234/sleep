@@ -1,0 +1,106 @@
+.footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-m);
+}
+.footer__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 96%;
+}
+.footer__part {
+    width: calc(100% - 2 * 24vw);
+}
+.footer__nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    gap: var(--space-m);
+}
+.footer__link {
+    padding: var(--space-s) var(--space-l);
+    border-radius: var(--border-radius-l);
+    text-align: center;
+    color: var(--text-color-friday);
+    font-weight: 700;
+    font-size: clamp(0.7rem, 3vw, 3.375rem);
+    background-color: var(--bg-color-thirdy);
+    transition:
+        transform 0.25s ease,
+        padding 0.25s ease;
+}
+.footer__link:hover {
+    background-color: var(--bg-color-hover-primary);
+    transform: scaleX(1.2);
+    padding: var(--space-s);
+    border-radius: var(--border-radius-m);
+}
+.footer__link:active {
+    background-color: var(--bg-color-active-primary);
+}
+.footer__logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+.footer__logo-img {
+    width: 25vw;
+}
+.footer__text {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 80%;
+}
+.footer__title {
+    color: var(--text-color-primary);
+    font-weight: 650;
+    font-size: clamp(4.5rem, 9vw, 9rem);
+    bottom: var(--space-l);
+    left: 0;
+    align-self: flex-start;
+}
+.footer__taranka {
+    width: 15vw;
+    align-self: flex-end;
+    margin-top: -0.25em;
+    margin-right: -0.2em;
+    position: relative;
+    z-index: 1;
+}
+.footer__img {
+    width: 24vw;
+}
+
+@media screen and (max-width: 1130px) {
+    .footer__container {
+        flex-direction: column;
+        gap: var(--space-l);
+        justify-content: center;
+        align-items: center;
+    }
+    .footer__part {
+        width: 75%;
+    }
+}
+
+@media screen and (max-width: 744px) {
+    .footer__taranka {
+        width: 48vw;
+    }
+    .footer__part {
+        width: 100%;
+    }
+    .footer__link {
+        font-size: 3rem;
+        width: 80%;
+    }
+    .footer__nav {
+        flex-direction: column;
+    }
+}

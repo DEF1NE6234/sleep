@@ -95,6 +95,12 @@
     border-radius: var(--border-radius-l);
     padding: var(--space-s);
 }
+.nav__search-icon {
+    transition: transform 0.5s ease;
+}
+.nav__search-icon:hover {
+    transform: rotate(-62deg);
+}
 .nav__input {
     background: none;
     border: none;
@@ -112,6 +118,18 @@
     color: var(--text-color-friday);
     font-weight: 700;
     font-size: clamp(1.125rem, 1.5vw, 1.5rem);
+    transition:
+        transform 0.25s ease,
+        padding 0.25s ease;
+}
+.nav__link:hover {
+    background-color: var(--bg-color-hover-primary);
+    transform: scaleX(1.2);
+    padding: var(--space-s);
+    border-radius: var(--border-radius-m);
+}
+.nav__link:active {
+    background-color: var(--bg-color-active-primary);
 }
 @media screen and (min-width: 744px) and (max-width: 1279px) {
     .nav {
@@ -133,7 +151,7 @@
         transform: none;
         height: auto;
         width: 30%;
-        gap: var(--space-s);
+        gap: var(--space-l);
     }
     .header__label {
         display: none;

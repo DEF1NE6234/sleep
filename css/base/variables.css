@@ -7,6 +7,9 @@
     --bg-color-thirdy: #958b76;
     --bg-color-quadruple: #8c9c84;
 
+    --bg-color-hover-primary: rgba(255, 255, 255, 0.2);
+    --bg-color-active-primary: rgba(255, 255, 255, 0.4);
+
     --text-color-primary: #3f7b82;
     --text-color-secondary: #958b76;
     --text-color-thirdy: #b0cab7;

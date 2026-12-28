@@ -85,6 +85,10 @@
     border-radius: var(--border-radius-l);
     width: 50%;
     background-color: var(--bg-color-thirdy);
+    transition: width 1s ease;
+}
+.hero__line:hover {
+    width: 75%;
 }
 
 .hero__text-block-2 {

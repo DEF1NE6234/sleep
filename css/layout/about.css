@@ -105,6 +105,10 @@
     border-radius: var(--border-radius-l);
     width: 15%;
     background-color: var(--bg-color-thirdy);
+    transition: width 1s ease;
+}
+.about__line:hover {
+    width: 75%;
 }
 @media screen and (max-width: 743px) {
     .about__text {
